@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Carol Pena Confeitaria · Jaú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#1c1838;--noite2:#2a2452;--ouro:#e8a83e;--ouro-esc:#8a4f00;--mor:#b0122b;--creme:#fbf4e6;--tinta:#241a2e;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Manrope,sans-serif;color:var(--tinta);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:700;line-height:1.05;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+section{padding:64px 0}
+.rot{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--mor);margin-bottom:14px}
+.escuro{background:var(--noite);color:#f6efe0}.escuro .rot{color:var(--ouro)}
+.btn{display:inline-block;padding:15px 24px;font-weight:700;text-decoration:none;background:var(--ouro);color:#1c1838;border-radius:6px}
+.btn.mor{background:var(--mor);color:#fff}
+.acucar{height:18px;background:radial-gradient(circle at 9px 9px,var(--ouro) 3px,transparent 3.5px) 0 0/18px 18px repeat-x}
+.acucar.cl{background:radial-gradient(circle at 9px 9px,#f6efe0 3px,transparent 3.5px) 0 0/18px 18px repeat-x}
+/* topo */
+.topo{padding:0}
+.topo .grid{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .foto{position:relative;background:var(--noite2)}
+.topo .foto img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.topo .tx{padding:34px var(--m) 44px}
+.marca{font-family:Fraunces,serif;font-style:italic;color:var(--ouro);font-size:22px;margin-bottom:18px}
+.topo h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.topo h1 em{color:var(--ouro);font-style:italic}
+.topo p.l{max-width:30em;margin-bottom:26px;color:#e9e0ce}
+.bolas{display:flex;gap:10px;margin-top:26px;font-size:15px;color:#e9e0ce}
+/* faixa */
+.faixa{background:var(--ouro);color:#1c1838;padding:22px 0}
+.faixa .wrap{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center}
+.faixa b{font-family:Fraunces,serif;font-size:44px;line-height:1}
+.faixa span{font-weight:700}
+/* vitrine */
+.vit h2,.loja h2,.gal h2,.dep h2,.ped h2,.dud h2,.end h2{font-size:clamp(34px,8vw,56px);margin-bottom:12px}
+.vit .sub{margin-bottom:34px;max-width:34em}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;border-radius:200px 200px 14px 14px;overflow:hidden;box-shadow:0 1px 0 rgba(36,26,46,.12);display:flex;flex-direction:column}
+.card .pic{aspect-ratio:1/1;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover}
+.card .c{padding:20px 22px 26px}
+.card h3{font-size:28px;margin-bottom:6px}
+.card p{margin-bottom:16px;color:#4a3d52}
+.card .btn{padding:12px 20px}
+/* loja */
+.loja .g{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+.loja .pic{border-radius:14px;overflow:hidden}
+.loja .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.loja p{margin-bottom:14px;color:#e9e0ce}
+/* galeria */
+.gal .t{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.gal .t div{overflow:hidden;border-radius:10px}
+.gal .t img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.gal .t div:nth-child(3n+1) img{aspect-ratio:1/1}
+/* depoimentos */
+.dep{background:#f1e3c4}
+.dep .q{display:grid;gap:18px;margin-top:28px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{background:var(--creme);padding:26px 24px;border-left:6px solid var(--mor);border-radius:4px}
+.dep blockquote p{font-family:Fraunces,serif;font-size:22px;line-height:1.3;margin-bottom:12px}
+.dep cite{font-style:normal;font-size:14px;font-weight:700;color:var(--mor)}
+.dep .est{color:var(--ouro-esc);letter-spacing:.2em;font-size:15px;margin-bottom:8px}
+/* pedido */
+.ped form{background:var(--noite2);padding:26px 22px;border-radius:14px;margin-top:24px;max-width:640px}
+.ped fieldset{border:0;padding:0;margin-bottom:16px}
+.ped legend{font-family:Fraunces,serif;font-size:22px;margin-bottom:12px}
+.ped fieldset label{display:block;padding:13px 16px;margin-bottom:8px;border:2px solid #5a5190;border-radius:8px;cursor:pointer}
+.ped label:has(:checked){border-color:var(--ouro);background:#3a3270}
+.ped label:has(:focus-visible){outline:3px solid #fff}
+.ped input[type=checkbox]{margin-right:10px;accent-color:#e8a83e}
+.ped input[type=text]{width:100%;padding:13px;border-radius:8px;border:2px solid #5a5190;background:#fff;color:var(--tinta);font:inherit;margin:8px 0 16px}
+.ped [data-msg]{background:#13112b;padding:14px;border-radius:8px;margin-bottom:16px;font-size:15px;color:#e9e0ce}
+.ped>.wrap>p{max-width:34em;color:#e9e0ce}
+/* duvidas */
+.dud details{border-bottom:2px solid #d9c8a4;padding:18px 0}
+.dud summary{font-family:Fraunces,serif;font-size:22px;font-weight:700;cursor:pointer}
+.dud details p{margin-top:10px;max-width:40em}
+/* endereco */
+.end{padding-bottom:0}
+.end .ad{font-family:Fraunces,serif;font-size:28px;line-height:1.2;margin:14px 0 18px}
+.end p{color:#e9e0ce;margin-bottom:8px}
+.end .foto{margin-top:34px}
+footer{background:var(--noite);color:#e9e0ce;text-align:center;padding:30px var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;text-align:center;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:860px){
+ :root{--m:40px}
+ .topo .grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px;height:100vh;max-height:860px}
+ .topo .foto{order:2}.topo .foto,.topo .foto .pic{height:100%}.topo .foto img{height:100%;aspect-ratio:auto}
+ .topo .tx{order:1;display:flex;flex-direction:column;justify-content:center;padding:40px max(var(--m),calc((100vw - 1180px)/2)) 40px max(var(--m),calc((100vw - 1180px)/2))}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .loja .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:60px}
+ .gal .t{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ .dep .q{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo escuro"><div class="grid">
+<div class="foto" data-entra="foto"><div class="pic"><img src="img/hero.jpg" alt="Sonho com açúcar por cima, visto de perto" width="945" height="945"></div></div>
+<div class="tx"><p class="marca" data-abre="0">Carol Pena · Jaú</p>
+<h1 data-abre="1">Confeitaria em Jaú, <em>do açúcar</em> ao morango.</h1>
+<p class="l" data-abre="2">Sonho com açúcar por cima, tortinhas com morango, cheesecake de frutas vermelhas e uma vitrine cheia de docinhos. Escolha e peça pelo WhatsApp.</p>
+<div data-cta-topo data-abre="3"><a class="btn" data-btn data-botao-topo href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<div class="bolas" data-abre="4"><span>R. Manuel Píres de Campos, 308</span></div></div></div></header>
+<div class="acucar"></div>
+<div class="faixa"><div class="wrap"><b>4,9</b><span>nota no Google, em 128 avaliações</span></div></div>
+
+<section class="vit"><div class="wrap"><p class="rot">A vitrine</p><h2 data-entra="sobe">Cinco para escolher</h2><p class="sub">Toque em pedir e a mensagem já vai pronta para a Carol Pena. Preços e disponibilidade, a gente combina na conversa.</p>
+<div class="cards">
+<article class="card"><div class="pic"><img src="img/sonho.jpg" alt="Sonho dourado com açúcar por cima" loading="lazy"></div><div class="c"><h3>Sonho com açúcar</h3><p>Dourado, com açúcar por cima e recheio claro aparecendo no meio.</p><a class="btn mor" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20sonho%20com%20a%C3%A7%C3%BAcar.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic"><img src="img/tortinhas.jpg" alt="Mini tortinhas de creme com morango" loading="lazy"></div><div class="c"><h3>Mini tortinhas com morango</h3><p>Creme branco em espiral, um morango inteiro e calda vermelha por cima.</p><a class="btn mor" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20pedir%20as%20mini%20tortinhas%20com%20morango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic"><img src="img/cheese.jpg" alt="Cheesecake com cobertura de frutas vermelhas" loading="lazy"></div><div class="c"><h3>Cheesecake de frutas vermelhas</h3><p>Camada branca cremosa e cobertura vermelha brilhante.</p><a class="btn mor" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20cheesecake%20de%20frutas%20vermelhas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic"><img src="img/docinhos.jpg" alt="Três docinhos com morango em prato quadrado" loading="lazy"></div><div class="c"><h3>Trio de docinhos com morango</h3><p>Três docinhos com morango e calda, num prato quadrado.</p><a class="btn mor" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20pedir%20os%20docinhos%20com%20morango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic"><img src="img/vit2.jpg" alt="Docinhos variados na vitrine" loading="lazy"></div><div class="c"><h3>Docinhos da vitrine</h3><p>Fileiras de docinhos coloridos, arrumados em forminhas.</p><a class="btn mor" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20pedir%20docinhos%20variados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></div></section>
+
+<div class="acucar cl" style="background-color:var(--noite)"></div>
+<section class="loja escuro"><div class="wrap"><div class="g"><div class="pic" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces com luz azul-violeta" loading="lazy" style="aspect-ratio:3/2"></div></div>
+<div><p class="rot">A casa</p><h2 data-entra="sobe">Vitrine acesa, doce escolhido</h2><p>Na vitrine, prateleiras de docinhos em forminhas e bandejas de doces maiores, sob uma luz azul-violeta que faz o dourado e o vermelho aparecerem mais.</p><a class="btn" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20saber%20o%20que%20tem%20na%20vitrine%20hoje." target="_blank" rel="noopener">Perguntar o que tem hoje</a></div></div></div></section>
+
+<section class="gal"><div class="wrap"><p class="rot">De pertinho</p><h2 data-entra="sobe">Detalhes que a gente vê</h2>
+<div class="t">
+<div data-entra="foto"><div class="pic"><img src="img/tortinha2.jpg" alt="Morango sobre creme branco" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/cheese2.jpg" alt="Cobertura vermelha do cheesecake" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/sonho2.jpg" alt="Sonhos dourados com açúcar" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Espresso na xícara branca" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/vit3.jpg" alt="Bandejas de doces na vitrine" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/prato2.jpg" alt="Doces variados em prato" loading="lazy"></div></div>
+</div></div></section>
+
+<section class="dep"><div class="wrap"><p class="rot">Quem já provou</p><h2>Quem deu 5 estrelas</h2>
+<div class="q">
+<blockquote><div class="est" aria-hidden="true">★★★★★</div><p>Doces muito gostosos</p><cite>Davi S. · no Google</cite></blockquote>
+<blockquote><div class="est" aria-hidden="true">★★★★★</div><p>Melhor lugar do mundo para comer doces maravilhosos! Doces de primeira qualidade, super caprichados, gostosos, atendimento especial.</p><cite>Flavia R. · no Google</cite></blockquote>
+<blockquote><div class="est" aria-hidden="true">★★★★★</div><p>Ambiente muito limpo e bem decorado. Qualidade inquestionável. Atendimento maravilhoso, simpáticos e educados.</p><cite>Rafael S. · no Google</cite></blockquote>
+</div></div></section>
+
+<section class="ped escuro"><div class="wrap"><p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2><p>Marque o que quer, escreva o detalhe e envie. A conversa abre no WhatsApp com tudo escrito.</p>
+<form data-pedido="5514981795284" data-oi="Oi, Carol Pena! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Escolha</legend>
+<label><input type="checkbox" value="sonho com açúcar">Sonho com açúcar</label>
+<label><input type="checkbox" value="mini tortinhas com morango">Mini tortinhas com morango</label>
+<label><input type="checkbox" value="cheesecake de frutas vermelhas">Cheesecake de frutas vermelhas</label>
+<label><input type="checkbox" value="doce com morango no prato">Doce com morango</label>
+<label><input type="checkbox" value="docinhos variados">Docinhos variados</label>
+</fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Carol Pena! Vim pelo site e quero fazer um pedido.</p>
+<a class="btn" data-btn data-envia href="https://wa.me/5514981795284" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+
+<section class="dud"><div class="wrap"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço um pedido?</summary><p>Monte o pedido aqui no site ou toque em "Pedir este" em qualquer doce. A mensagem abre pronta no WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário de funcionamento?</summary><p>Pergunte no WhatsApp: o horário confirmado vem direto da loja.</p></details>
+<details><summary>Dá para ir até a loja?</summary><p>Dá, o endereço está logo abaixo: Rua Manuel Píres de Campos, 308, Jardim Antonina, Jaú.</p></details>
+</div></section>
+
+<section class="end escuro"><div class="wrap"><p class="rot">Onde fica</p><h2>Carol Pena Confeitaria</h2>
+<p class="ad">R. Manuel Píres de Campos, 308<br>Jardim Antonina, Jaú - SP<br>CEP 17211-230</p>
+<p>WhatsApp: (14) 98179-5284</p><p>Horário: pergunte no WhatsApp.</p>
+<p style="margin-top:18px"><a class="btn" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20saber%20como%20chegar%20e%20o%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
+<div class="foto" data-entra="foto"><div class="pic"><img src="img/hero.jpg" alt="Sonho com açúcar, de perto" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;border-radius:14px 14px 0 0"></div></div></div></section>
+<div class="acucar cl" style="background-color:var(--noite)"></div>
+<footer>Carol Pena Confeitaria · Jaú - SP</footer>
+<a class="btn mor fixo" data-btn href="https://wa.me/5514981795284?text=Oi%2C%20Carol%20Pena%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
